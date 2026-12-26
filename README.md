@@ -1,4 +1,4 @@
-# Fusion Core
+# PIRATOR MOD LOADER
 
 [![](https://dcbadge.limes.pink/api/server/MzufgkERdS)](https://discord.gg/MzufgkERdS)
 
